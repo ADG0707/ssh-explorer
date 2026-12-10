@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SSH Explorer
+GenericName=File Manager
+Comment=Browse local files and remote hosts over SSH/SFTP
+Exec=ssh-explorer
+Icon=ssh-explorer
+Terminal=false
+Categories=System;FileTools;FileManager;Network;Qt;
